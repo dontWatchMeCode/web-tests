@@ -131,7 +131,7 @@ The command recursively downloads allowed URLs, preserves their site structure, 
 | --- | --- |
 | SSL | `_logs/ssl.json` when logging is enabled |
 | Crawler | `_logs/crawler/<day>/<time>/` |
-| Offline mirror | `_offline_version/<day>/<time>/` (subject to the limitation above) |
+| Offline mirror | `_offline_version/<day>/<time>/` |
 
 ## Troubleshooting
 
