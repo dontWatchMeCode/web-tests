@@ -21,6 +21,8 @@ npm run crawl    # recursive link check from settings/crawl.conf
 npm run offline  # mirror the sites in settings/offline.conf
 ```
 
+Check the [offline-mode limitations](docs/known-issues.md) before relying on a mirror.
+
 The CLI sets `NODE_TLS_REJECT_UNAUTHORIZED=0` for every command, which disables Node.js certificate verification. Run it only where that is acceptable.
 
 ## Docs
