@@ -1,6 +1,6 @@
 # Web Tests
 
-A small TypeScript command-line toolkit for checking and downloading websites.
+TypeScript CLI for checking TLS certificates, finding broken links, and mirroring websites.
 
 ## Install
 
