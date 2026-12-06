@@ -123,7 +123,7 @@ Run the mirror:
 npm run offline
 ```
 
-The command recursively downloads allowed URLs, preserves their site structure, and sends a mobile browser user agent. Output is intended for `_offline_version/<day>/<time>/`, but the current timestamp defect described below affects every run.
+The command recursively downloads allowed URLs, preserves their site structure, and sends a mobile browser user agent. Output is intended for `_offline_version/<day>/<time>/`, but the current timestamp defect ([Known Issues](known-issues.md)) affects every run.
 
 ## Output Directories
 
