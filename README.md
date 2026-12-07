@@ -29,3 +29,7 @@ The CLI sets `NODE_TLS_REJECT_UNAUTHORIZED=0` for every command, which disables 
 
 - [Configuration, output directories and troubleshooting](docs/configuration.md)
 - [Known issues and the security warning](docs/known-issues.md)
+
+## License
+
+Public domain under the [Unlicense](LICENSE).
